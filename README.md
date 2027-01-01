@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Chirag Choudhary 👋
+Aspiring Software Developer · Python · AI & ML
+Python
+Open to collaboration
 
-<!--
-**chiragchoudhary838/chiragchoudhary838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring software developer passionate about technology, artificial intelligence and solving real-world problems through programming.
+
+Currently Learning
+- Python through Harvard CS50
+- Git and GitHub
+- Software development fundamentals
+Languages & Tools
+
+
+Python
+
+
+Git
+
+
+GitHub
+
+
+VS Code
+
+My Goals
+- Build real-world software projects.
+- Explore artificial intelligence and machine learning.
+- Contribute to open-source projects.
+- Collaborate with developers worldwide.
+Learn. Build. Collaborate. Repeat.
